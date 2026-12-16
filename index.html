@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ghosty &amp; Bones Arcade 🎮</title>
-<meta name="description" content="Pick a game to play: Present Patrol, Campsite Invaders, Seashell Shore Dash, GRIND, or Conspiracy Theory Catcher.">
+<meta name="description" content="Pick a game to play: Fuzz Patrol, Present Patrol, Campsite Invaders, Seashell Shore Dash, GRIND, or Conspiracy Theory Catcher.">
 <style>
   :root {
     --ink: #1f2937;
@@ -94,6 +94,8 @@
   .card.grind .tag { background:#f7ede0; color:#c2351f; }
   .card.cryptid .play { background: linear-gradient(180deg, #6b7e35, #46551f); }
   .card.cryptid .tag { background:#eef1e2; color:#46551f; }
+  .card.fuzzpatrol .play { background: linear-gradient(180deg, #9944ea, #6625bc); }
+  .card.fuzzpatrol .tag { background:#f2e7ff; color:#6625bc; }
   .card.presentpatrol .play { background: linear-gradient(180deg, #ff9ccd, #d44a91); }
   .card.presentpatrol .tag { background:#ffe7f4; color:#d44a91; }
 
@@ -109,10 +111,50 @@
   <header>
     <span class="badge">GHOSTY &amp; BONES ARCADE</span>
     <h1>Pick a Game! 🎮</h1>
-    <p class="sub">Five free browser games — no download, just tap and play.</p>
+    <p class="sub">Six free browser games — no download, just tap and play.</p>
   </header>
 
   <main class="cards">
+
+    <!-- Fuzz Patrol -->
+    <a class="card fuzzpatrol" href="fuzz-patrol.html" aria-label="Play Fuzz Patrol">
+      <div class="art">
+        <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="fpSky" x2="0" y2="1"><stop stop-color="#249aff"/><stop offset="1" stop-color="#bafcff"/></linearGradient>
+            <radialGradient id="fpFur" cx=".36" cy=".25" r=".78"><stop stop-color="#edaaff"/><stop offset=".65" stop-color="#ab4dfc"/><stop offset="1" stop-color="#5222a4"/></radialGradient>
+            <g id="fpShop">
+              <path fill="#ffcd7a" d="M0 73h104v88H0z"/><path fill="#356a98" stroke="#fff" stroke-width="4" d="M12 102h80v46H12z"/>
+              <path fill="#f85646" d="M0 67h106v8H0zm0 21h106v18H0z"/><path stroke="#fff" stroke-width="13" d="M18 88v18m25-18v18m25-18v18m25-18v18"/>
+              <circle cx="115" cy="129" r="27" fill="#59c448"/><circle cx="112" cy="120" r="19" fill="#9cde47"/>
+            </g>
+            <g id="fpEye"><ellipse rx="16" ry="19" fill="white"/><ellipse cx="2" rx="11" ry="14" fill="#15153c"/><circle cx="-1" cy="-6" r="4" fill="white"/></g>
+          </defs>
+          <rect width="400" height="200" fill="url(#fpSky)"/>
+          <path stroke="#fff" stroke-width="18" stroke-linecap="round" d="M30 39h76m-53-12h24m211 24h39"/>
+          <path fill="#526380" d="M0 141h400v59H0z"/><path fill="#ffe15d" d="M197 180h6l2 20h-10z"/>
+          <use href="#fpShop"/><use href="#fpShop" transform="translate(400) scale(-1 1)"/>
+          <g transform="translate(198 107) rotate(-9)">
+            <path stroke="#6825bc" stroke-width="5" d="M-32-42l-9-26M32-42l9-26"/>
+            <circle cx="-41" cy="-68" r="8" fill="url(#fpFur)"/><circle cx="41" cy="-68" r="8" fill="url(#fpFur)"/>
+            <path fill="url(#fpFur)" d="M65 0L57 3L65 7L56 9L63 14L55 15L61 20L52 21L58 27L49 26L54 33L46 31L50 38L41 36L45 43L37 40L39 47L31 43L33 51L26 46L26 54L19 49L19 57L13 50L11 58L7 52L4 59L0 52L-4 59L-7 52L-11 58L-13 50L-19 57L-19 49L-26 54L-26 46L-32 51L-31 43L-39 47L-37 40L-45 43L-41 36L-50 38L-46 31L-54 33L-49 26L-58 27L-52 21L-61 20L-55 15L-63 14L-56 9L-65 7L-57 3L-65 0L-57 -3L-65 -7L-56 -9L-63 -14L-55 -15L-61 -20L-52 -21L-58 -27L-49 -26L-54 -33L-46 -31L-50 -38L-41 -36L-45 -43L-37 -40L-39 -47L-31 -43L-33 -51L-26 -46L-26 -54L-19 -49L-19 -57L-13 -50L-11 -58L-7 -52L-4 -59L0 -52L4 -59L7 -52L11 -58L13 -50L19 -57L19 -49L26 -54L26 -46L33 -51L31 -43L39 -47L37 -40L45 -43L41 -36L50 -38L46 -31L54 -33L49 -26L58 -27L52 -21L61 -20L55 -15L63 -14L56 -9L65 -7L57 -3Z"/>
+            <use href="#fpEye" x="-20" y="-4"/><use href="#fpEye" x="20" y="-4"/>
+            <ellipse cy="23" rx="11" ry="8" fill="#311348"/><ellipse cy="27" rx="7" ry="4" fill="#ff6aaf"/>
+          </g>
+          <g transform="translate(300 63) rotate(14)"><circle r="19" fill="#65fafa" stroke="#192953" stroke-width="4"/><ellipse cy="6" rx="37" ry="12" fill="#9162ed" stroke="#192953" stroke-width="4"/><path stroke="#fff64f" stroke-width="6" stroke-linecap="round" d="M-22 7h1m20 3h1m20-3h1"/></g>
+        </svg>
+      </div>
+      <div class="body">
+        <div class="title"><span class="emoji">🛸</span>Fuzz Patrol</div>
+        <p class="desc"><b>Fuzzy aliens have taken over Maple!</b> Zap them back home, rescue a lost puppy and catch King Fuzz aboard the mothership. Find hidden stars to unlock two secret levels.</p>
+        <div class="meta">
+          <span class="tag">Arcade</span>
+          <span class="tag">12 levels</span>
+          <span class="tag">Ages 4+</span>
+        </div>
+        <span class="play">Play Fuzz Patrol ▶</span>
+      </div>
+    </a>
 
     <!-- Present Patrol -->
     <a class="card presentpatrol" href="present-patrol.html" aria-label="Play Present Patrol">
